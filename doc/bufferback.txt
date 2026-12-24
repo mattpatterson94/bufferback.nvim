@@ -1,0 +1,37 @@
+*bufferback.txt*  Restore recently closed file buffers
+
+==============================================================================
+BUFFERBACK                                                  *bufferback.nvim*
+
+Bufferback remembers deleted file buffers and their cursor positions for the
+current Neovim session. Unnamed buffers and URI buffers are not recorded.
+
+COMMANDS
+
+:BufferBack                                                     *:BufferBack*
+        Restore the most recently closed file that still exists on disk.
+
+:BufferBackList                                             *:BufferBackList*
+        Show the remembered file names in a notification.
+
+:BufferBackDelete                                         *:BufferBackDelete*
+        Delete the current buffer with :bdelete. Unsaved changes are protected
+        by Neovim's normal checks. The BufDelete hook records the file.
+
+SETUP                                                    *bufferback-setup*
+>
+    require("bufferback").setup({
+      max_stack_size = 200,
+      keymaps = {
+        enable = true,
+        delete_buffer = "<S-w>",
+        restore_buffer = "<S-M-w>",
+        list_stack = "<leader>bL",
+      },
+      notifications = { enabled = false, level = vim.log.levels.INFO },
+    })
+<
+Set an individual keymap to false to disable it, or set keymaps.enable = false
+for no mappings. Buffer history is in memory and does not survive a restart.
+
+ vim:tw=78:ts=8:ft=help:norl:

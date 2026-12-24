@@ -1,8 +1,6 @@
-fzf-lua-import-fzf-lua-import.nvim	fzf-lua-import.txt	/*fzf-lua-import-fzf-lua-import.nvim*
-fzf-lua-import-fzf-lua-import.nvim-configuration	fzf-lua-import.txt	/*fzf-lua-import-fzf-lua-import.nvim-configuration*
-fzf-lua-import-fzf-lua-import.nvim-in-action	fzf-lua-import.txt	/*fzf-lua-import-fzf-lua-import.nvim-in-action*
-fzf-lua-import-fzf-lua-import.nvim-installation	fzf-lua-import.txt	/*fzf-lua-import-fzf-lua-import.nvim-installation*
-fzf-lua-import-fzf-lua-import.nvim-supported-languages	fzf-lua-import.txt	/*fzf-lua-import-fzf-lua-import.nvim-supported-languages*
-fzf-lua-import-fzf-lua-import.nvim-usage	fzf-lua-import.txt	/*fzf-lua-import-fzf-lua-import.nvim-usage*
-fzf-lua-import-table-of-contents	fzf-lua-import.txt	/*fzf-lua-import-table-of-contents*
-fzf-lua-import.txt	fzf-lua-import.txt	/*fzf-lua-import.txt*
+:BufferBack	bufferback.txt	/*:BufferBack*
+:BufferBackDelete	bufferback.txt	/*:BufferBackDelete*
+:BufferBackList	bufferback.txt	/*:BufferBackList*
+bufferback-setup	bufferback.txt	/*bufferback-setup*
+bufferback.nvim	bufferback.txt	/*bufferback.nvim*
+bufferback.txt	bufferback.txt	/*bufferback.txt*

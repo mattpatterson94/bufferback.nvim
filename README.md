@@ -44,3 +44,6 @@ Using Lazy:
 <S-M-w> - Restore buffer
 <leader>bL - See deleted buffers
 ```
+
+See `:help bufferback.nvim` for commands and configuration. The help source is
+`doc/bufferback.txt`; regenerate its tags with `:helptags doc` from this checkout.
